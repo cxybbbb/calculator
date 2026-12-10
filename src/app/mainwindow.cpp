@@ -1,4 +1,4 @@
-#include "mainwindow.h"
+﻿#include "mainwindow.h"
 #include "ui_mainwindow.h"
 
 #include "OperationRegistry.h"
@@ -13,7 +13,7 @@
 
 //123
 //456
-
+//77777
 MainWindow::MainWindow(OperationRegistry *registry, QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
